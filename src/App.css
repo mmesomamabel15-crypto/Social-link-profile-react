@@ -60,30 +60,6 @@
 
 }
 
-.button-holder {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    border: 2px solid black;
-    width: 100%;
-}
-
-.butt {
-    background-color: var(--Grey-700);
-
-    border: none;
-    color: white;
-    padding: 0.5em 1em;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 1rem;
-    margin: 0.5em 0.25em;
-    cursor: pointer;
-    width: 80%;
-}
 
 .profile {
   display: flex;
@@ -96,44 +72,4 @@
   width: 30%
 }
 
-.img {
-  width: 50%;
-  border-radius: 50%;
-}
 
-
-/* .bio {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-} */
-
-.bio-upper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px;
-}
-
-.bio-upper p {
-  color: var(--Green);
-  font-size: 12px;
-}
-
-.bio-upper h2 {
-  color: var(--White);
-}
-
-.bio h4 {
-  color: var(--White);
-  font-size: 12px;
-}
-
-.main {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  background-color: var(--Grey-900);
-}

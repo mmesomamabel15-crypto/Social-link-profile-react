@@ -1,6 +1,6 @@
 import Avatar from './Avatar';
 import Button from './Button';
-import Bio from './bio';
+import Bio from './Bio';
 
 import avatarSrc from '../assets/avatar-jessica.jpeg';
 
@@ -21,7 +21,7 @@ function ProfileCard() {
     const logger = () => console.log(`Clicked on ${link.name}`)
 
     return (
-        <div className='flex sm:block  md:inline lg:block  flex-col items-center border border-green-700 rounded-[10px] p-[10px] bg-grey-500 w-[20%]'>
+        <div className='flex flex-col items-center rounded-[10px] p-[10px] bg-gray-800 w-[20%]'>
             <Avatar 
                 src={avatarSrc} 
                 alt={avatarDesc} 
@@ -33,7 +33,7 @@ function ProfileCard() {
                 hobbies={hobbies} 
             />
 
-            <div className='button-holder'>
+            <div className='flex flex-col items-center gap-[10px] w-full'>
                 {socialLinks.map(link => {
                     return (
                         <Button 
@@ -49,3 +49,5 @@ function ProfileCard() {
 }  
 
 export default ProfileCard;
+
+
